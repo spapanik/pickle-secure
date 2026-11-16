@@ -29,7 +29,7 @@ pickles. `pickle-secure` offers a similar API as the built-in pickle.
 [licence_url]: https://pickle-secure.readthedocs.io/en/stable/LICENSE/
 [codecov_badge]: https://codecov.io/github/spapanik/pickle-secure/graph/badge.svg?token=Q20F84BW72
 [codecov_url]: https://codecov.io/github/spapanik/pickle-secure
-[readthedocs_badge]: https://readthedocs.org/projects/pickle-secure/badge/?version=latest
+[readthedocs_badge]: https://app.readthedocs.org/projects/pickle-secure/badge/?version=latest
 [readthedocs_url]: https://pickle-secure.readthedocs.io/en/latest/
 [pypi_badge]: https://img.shields.io/pypi/v/pickle-secure
 [pypi_url]: https://pypi.org/project/pickle-secure
